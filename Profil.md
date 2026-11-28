@@ -22,7 +22,7 @@ Pvp Lite is a Minecraft server available in 1.21.11.
 
 You will find different game modes there like PvP or a game mode 100% invented by us, "Fortress".
 
-_The server doesn't have a Discord server._
+Discord: https://discord.gg/BeAN3cyjdU
 
 ### | Nookup 🗨️|
 
